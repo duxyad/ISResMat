@@ -2,6 +2,8 @@
 A framework that matches the schemas of relational tables by fine-tuning
 a pre-trained language model.
 
+[In Situ Neural Relational Schema Matcher (ICDE 2024)](https://ieeexplore.ieee.org/document/10597805/)
+
 ## Dependencies
 If you use conda, you can create an environment with the following command:
 ```
